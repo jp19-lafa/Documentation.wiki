@@ -6,3 +6,4 @@
 ## Coding Rules
 * [formatters](https://github.com/jp19-lafa/Documentation/wiki/Install-Code-Formatters)
 * [c/c++](https://github.com/jp19-lafa/Documentation/wiki/C-Cpp-Coding-Style)
+* [typescript](https://github.com/jp19-lafa/Documentation/wiki/Typescript)
