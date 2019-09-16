@@ -1,7 +1,9 @@
 <img src="https://raw.githubusercontent.com/jp19-lafa/Documentation/master/images/branding/plant_transparent.png" style="width: 100%" />
 
-## general
+## General
 * [Home](https://github.com/jp19-lafa/Documentation/wiki)
+
+## Git
 * [Issues](https://github.com/jp19-lafa/Documentation/wiki/Issues)
 * [Pull Request](https://github.com/jp19-lafa/Documentation/wiki/Pull-Requests)
 * [Branches](https://github.com/jp19-lafa/Documentation/wiki/Branches)
