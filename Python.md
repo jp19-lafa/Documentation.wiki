@@ -135,6 +135,53 @@ set_resizable(NotResizable):
 
 [](#names-interface) Interfaces should start with the letter I.
 
+[](#names-docstring) Each method and class must contain a docstring telling the user what the class/method does followed by how to use it.
+
+###### Right:
+
+```python
+class Mqtt:
+ """
+ Start and manage a mqtt connection to a mqtt server
+ Supply the connection info to the constructor and call
+ @start() to start the connection
+ add callback to specific event via the 
+ @event(name, callback) function
+ """
+ def start():
+  """
+  Start a connection to the mqtt broker. 
+  This method must be called first before calling any other method
+  """
+ def event(name, callback):
+  """
+  Run a callback whenever a certain event happens
+  @name is a value from EMqttEvent telling us what callback to run after a event happens
+  @callback is a function that is ran every time a event runs. The callback receives one argument
+  This argument is the payload from the mqtt broker 
+  """
+```
+
+###### Wrong:
+
+```python
+class Mqtt:
+ """
+ @start() to start the connection
+ add callback to specific event via the 
+ @event(name, callback) function
+ """
+ def start():
+  """
+  Must be called first
+  """
+ def event(name, callback):
+  """
+  name is a name
+  callback is a function that is called
+  """
+```
+
 ### Singleton pattern
 
 [](#singleton-static-member) Use a static member function named "the()" to access the instance of the singleton.
