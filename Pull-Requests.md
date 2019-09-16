@@ -66,3 +66,7 @@ eg `BUG` or `Feature`
 ### checks
 
 [](#checks) All checks from our ci pipeline must succeed before merging into master.
+
+### Closing
+
+[](#closing) When closing a pull request remove the branch the pull request was coming from
