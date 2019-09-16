@@ -10,12 +10,12 @@ We'll definitely be tweaking and amending this over time, so let's consider it a
 
 [](#general) Each issue should follow the markdown rules.
 
-[](#title) If the issue is a user story from jira use the `[feature] jira_number-description` syntax. Where `jira-number` is the number of the jira story and `description` is a one/two word description
+[](#title) If the issue is a user story from jira use the `[FEATURE] jira_number-description` syntax. Where `jira-number` is the number of the jira story and `description` is a one/two word description
 
 ###### Right:
 
 ```markdown
-[feature] 40-mqtt
+[FEATURE] 40-mqtt
 ```
 
 ###### Wrong:
@@ -25,15 +25,16 @@ We'll definitely be tweaking and amending this over time, so let's consider it a
 feature 40
 feature 40-mqtt
 40-mqtt
+[feature] 40-mqtt
 ```
 
-[](#title) If the issue is about something else use the `[issue] description`syntax. Where `issue` is the type of issue and `description` is a one/two word description
+[](#title) If the issue is about something else use the `[issue] description`syntax. Where `issue` is the type of issue (in capital letters) and `description` is a one/two word description
 
 ###### Right:
 
 ```markdown
-[bug] i2c sync
-[refactor] db connection
+[BUG] i2c sync
+[REFACTOR] db connection
 ```
 
 ###### Wrong:
@@ -42,6 +43,7 @@ feature 40-mqtt
 bug i2c sync
 i2c-sync
 refactor db connection
+[refactor] db connection
 refactor-db connection
 ```
 
