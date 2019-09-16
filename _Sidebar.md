@@ -4,6 +4,7 @@
 * [Home](https://github.com/jp19-lafa/Documentation/wiki)
 * [Issues](https://github.com/jp19-lafa/Documentation/wiki/Issues)
 * [Pull Request](https://github.com/jp19-lafa/Documentation/wiki/Pull-Requests)
+* [Branches](https://github.com/jp19-lafa/Documentation/wiki/Branches)
 
 ## Coding Rules
 * [Formatters](https://github.com/jp19-lafa/Documentation/wiki/Install-Code-Formatters)
