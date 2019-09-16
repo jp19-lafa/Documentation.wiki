@@ -141,7 +141,7 @@ void do_something(Context* context);
 ###### Right:
 
 ```cpp
-do_something(something, AllowFooBar::Yes);
+do_something(something, EAllowFooBar::Yes);
 paint_text_with_shadows(context, ..., text_stroke_width > 0, is_horizontal());
 set_resizable(false);
 ```
@@ -153,7 +153,7 @@ do_something(something, false);
 set_resizable(NotResizable);
 ```
 
-[](#names-enum-members) Enum members should use InterCaps with an initial capital letter.
+[](#names-enum-members) Enum members should use InterCaps with an initial capital letter prefixed with the letter E.
 
 [](#names-const-to-define) Prefer `const` to `#define`. Prefer inline functions to macros.
 
