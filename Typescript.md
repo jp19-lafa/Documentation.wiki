@@ -73,15 +73,15 @@ public length: number = 0 ;
 ###### Right:
 
 ```ts
-set_port(port: number): void; // Sets m_port.
-port(): number; // Returns m_port.
+set_port(port: number): void { this.m_port = port; } // Sets m_port.
+port(): number { return this.m_port; } // Returns m_port.
 ```
 
 ###### Wrong:
 
-```cpp
-set_port(port: number): void; // Sets m_port.
-get_port(): number; // Returns m_port.
+```ts
+set_port(port: number): void { this.m_port = port; }// Sets m_port.
+get_port(): number { return this.m_port; } // Returns m_port.
 ```
 
 [](#names-out-argument) Precede getters that return values through out arguments with the word "get".
@@ -89,13 +89,13 @@ get_port(): number; // Returns m_port.
 ###### Right:
 
 ```ts
-get_filename_and_inode_id(name: string, id: InodeIdentifier): void;
+get_filename_and_inode_id(name: string, id: InodeIdentifier): void {}
 ```
 
 ###### Wrong:
 
 ```ts
-filename_and_inode_id(name: string, id: InodeIdentifier): void;
+filename_and_inode_id(name: string, id: InodeIdentifier): void {}
 ```
 
 [](#names-verb) Use descriptive verbs in function names.
@@ -103,13 +103,13 @@ filename_and_inode_id(name: string, id: InodeIdentifier): void;
 ###### Right:
 
 ```ts
-convert_to_ascii(text: char[], size: number): bool;
+convert_to_ascii(text: char[], size: number): bool {}
 ```
 
 ###### Wrong:
 
 ```ts
-to_ascii(text: char[], size: number): bool;
+to_ascii(text: char[], size: number): bool {}
 ```
 
 [](#names-enum-to-bool) Prefer enums to bools on function parameters if callers are likely to be passing constants, since named constants are easier to read at the call site. An exception to this rule is a setter function, where the name of the function already makes clear what the boolean is.
@@ -117,16 +117,16 @@ to_ascii(text: char[], size: number): bool;
 ###### Right:
 
 ```ts
-do_something(something, EFooBar.Yes);
-paint_text_with_shadows(context, ..., text_stroke_width > 0, is_horizontal());
-set_resizable(false);
+do_something(something, EFooBar.Yes) {}
+paint_text_with_shadows(context, ..., text_stroke_width > 0, is_horizontal()) {}
+set_resizable(false) {}
 ```
 
 ###### Wrong:
 
 ```ts
-do_something(something, false);
-set_resizable(NotResizable);
+do_something(something, false) {}
+set_resizable(NotResizable) {}
 ```
 
 [](#names-enum-members) Enum members should use InterCaps with an initial capital letter. The name of the enum itself must be prefixed with the letter E.
@@ -181,14 +181,14 @@ for (let it = children.begin(); it != children.end(); it++)
 
 ```ts
 class UniqueObject {
-public static the(): UniqueObject;
+public static the(): UniqueObject {}
 ```
 
 ###### Wrong:
 
 ```ts
 class UniqueObject {
-public static shared(): UniqueObject;
+public static shared(): UniqueObject {}
 ...
 ```
 
