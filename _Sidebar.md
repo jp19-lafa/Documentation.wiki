@@ -4,6 +4,7 @@
 * [Home](https://github.com/jp19-lafa/Documentation/wiki)
 
 ## Coding Rules
-* [formatters](https://github.com/jp19-lafa/Documentation/wiki/Install-Code-Formatters)
-* [c/c++](https://github.com/jp19-lafa/Documentation/wiki/C-Cpp-Coding-Style)
-* [typescript](https://github.com/jp19-lafa/Documentation/wiki/Typescript)
+* [Formatters](https://github.com/jp19-lafa/Documentation/wiki/Install-Code-Formatters)
+* [C/C++](https://github.com/jp19-lafa/Documentation/wiki/C-Cpp-Coding-Style)
+* [Typescript](https://github.com/jp19-lafa/Documentation/wiki/Typescript)
+* [Python](https://github.com/jp19-lafa/Documentation/wiki/Python)
