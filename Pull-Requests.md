@@ -55,7 +55,7 @@ eg `BUG` or `Feature`
 
 ### review
 
-[](#review) At least on of the FarmLab members must verify a pull request. If more people can review it that is a bonus.
+[](#review) At least on of the FarmLab members must verify a pull request. If more people can review it that's a bonus.
 
 
 ### pgp
