@@ -153,7 +153,7 @@ do_something(something, false);
 set_resizable(NotResizable);
 ```
 
-[](#names-enum-members) Enum members should use InterCaps with an initial capital letter prefixed with the letter E.
+[](#names-enum-members) Enum members should use InterCaps with an initial capital letter. The name of the enum itself must be prefixed with the letter E.
 
 [](#names-const-to-define) Prefer `const` to `#define`. Prefer inline functions to macros.
 
