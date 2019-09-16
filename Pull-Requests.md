@@ -34,7 +34,7 @@ Each file is a log of a separate sensor.
 
 A new dependency has been added (PyYaml).
 To install it simply run the following command on your raspberry pi
-```
+```bash
 sudo pip install pyyaml # or in a virtual env
 ```
 After that you can start the application as normal
