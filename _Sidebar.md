@@ -2,6 +2,8 @@
 
 ## general
 * [Home](https://github.com/jp19-lafa/Documentation/wiki)
+* [Issues](https://github.com/jp19-lafa/Documentation/wiki/Issues)
+* [Pull Request](https://github.com/jp19-lafa/Documentation/wiki/Pull-Requests)
 
 ## Coding Rules
 * [Formatters](https://github.com/jp19-lafa/Documentation/wiki/Install-Code-Formatters)
@@ -9,4 +11,3 @@
 * [Typescript](https://github.com/jp19-lafa/Documentation/wiki/Typescript)
 * [Python](https://github.com/jp19-lafa/Documentation/wiki/Python)
 * [Markdown](https://github.com/jp19-lafa/Documentation/wiki/Markdown)
-* [Pull Request](https://github.com/jp19-lafa/Documentation/wiki/Pull-Requests)
