@@ -9,3 +9,4 @@
 * [Typescript](https://github.com/jp19-lafa/Documentation/wiki/Typescript)
 * [Python](https://github.com/jp19-lafa/Documentation/wiki/Python)
 * [Markdown](https://github.com/jp19-lafa/Documentation/wiki/Markdown)
+* [Pull Request](https://github.com/jp19-lafa/Documentation/wiki/Pull-Requests)
