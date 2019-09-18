@@ -10,7 +10,7 @@ We'll definitely be tweaking and amending this over time, so let's consider it a
 
 [](#general) Each issue should follow the markdown rules.
 
-[](#title) If the issue is a user story from jira use the `[FEATURE] jira_number-description` syntax. Where `jira-number` is the number of the jira story and `description` is a one/two word description
+[](#title) If the issue is a user story from jira use the `[FEATURE] jira-number-description` syntax. Where `jira-number` is the number of the jira story and `description` is a one/two word description
 
 ###### Right:
 
@@ -53,7 +53,7 @@ refactor-db connection
 ### labels
 
 [](#labels) Each issue must be marked with labels so we know what type of issue we are dealing with
-eg `BUG` or `Feature` or `EPIC`
+eg `BUG` or `FEATURE` or `EPIC`
 
 
 ### examples
