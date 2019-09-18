@@ -22,6 +22,8 @@ issue #34 | Added persistent storage on a node
 
 ```markdown
 Added storage
+issue #34 | added persistent storage on a node
+issue #34 Added persistent storage on a node
 ```
 
 [](#description) Tell us what you did and how you did it. Don't forget to give details on things we need to change on our environment such as a new dependency, extra commands to run etc
@@ -50,7 +52,7 @@ Storage is now added so we can survive if a network connection would fail
 ### labels
 
 [](#labels) Each pull request must be marked with labels so we know what type of pull request we are dealing with
-eg `BUG` or `Feature`
+eg `BUG` or `FEATURE`
 
 
 ### review
