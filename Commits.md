@@ -48,7 +48,7 @@ Added new options to a partitiontable object
 #### PGP
 [](#pgp) Each commit should be signed by a pgp key. Core team members don't need to but external users need to sign there keys
 <br>
-[GPG](https://help.github.com/en/articles/generating-a-new-gpg-key)
+[GPG On Github](https://help.github.com/en/articles/generating-a-new-gpg-key)
 
 #### Only function
 [](#function) Each commit should only add one thing (functional thing). Eg add `file creation` or add new `parsable object` etc. No commit should contain something like this `Added parser and writer` The `and` is a dead giveaway that you are doing multiple things.
