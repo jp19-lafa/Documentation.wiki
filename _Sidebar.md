@@ -18,4 +18,5 @@
 * [Markdown](https://github.com/jp19-lafa/Documentation/wiki/Markdown)
 
 ## Analysis
+* [Argumentation](https://github.com/jp19-lafa/Documentation/wiki/Argumentation)
 * [Sensors](https://github.com/jp19-lafa/Documentation/wiki/Sensors)
