@@ -20,7 +20,7 @@ We'll use the DS18B20 temperature sensor because of its specifications listed ab
   <img  src='https://raw.githubusercontent.com/jp19-lafa/Documentation/master/images/sensors/Pinout_DS18B20.png'>
 </p>
 
-`Datasheet`: [WaterTemperature]
+`Datasheet`:  [WaterTemperature]
 
 ## CRT14016P PH sensor
 ### Specifications
@@ -44,8 +44,7 @@ The optimal ph value is different for specific plants. This sensor can measure v
 
 Alkalinity is a measure of the waters ability to neutralize acidity and expressed as 'ppm' with a desirable range between 0 and 100. Levels between 30 and 60 are considered optimal for most plants.
 
-COPY PASTED from https://ag.umass.edu/greenhouse-floriculture/fact-sheets/water-quality-ph-alkalinity
-Irrigation water tests should always include both pH and alkalinity tests. A pH test by itself is not an indication of alkalinity. Water with high alkalinity (i.e., high levels of bicarbonates or carbonates) always has a pH value ÷7 or above, but water with high pH doesn't always have high alkalinity. This is important because high alkalinity exerts the most significant effects on growing medium fertility and plant nutrition.
+Irrigation water tests should always include both pH and alkalinity tests. A pH test by itself is not an indication of alkalinity. Water with high alkalinity (i.e., high levels of bicarbonates or carbonates) always has a pH value ÷7 or above, but water with high pH doesn't always have high alkalinity. This is important because high alkalinity exerts the most significant effects on growing medium fertility and plant nutrition. ([link])
 
 
 ## HIH6030-021-001 Air humidity and temperature sensor
@@ -75,7 +74,7 @@ Irrigation water tests should always include both pH and alkalinity tests. A pH 
 
 A small, low power sensor that measures the air humidity and the temperature of there surounding. The specifications are good to  enough to periodically monitor the relativ humidity and temperature. The data will be received over I2C on the main controller. (GPIO2 & GPIO3)
 
-`Datasheet`: [HIH6030]
+`Datasheet`:  [HIH6030]
 
 ## Light sensor module
 ### Specifications
@@ -92,15 +91,9 @@ A small, low power sensor that measures the air humidity and the temperature of 
 
 Very easy module to measure the light intensity of the environement of the plants. No circuit with seperate components (LDR, resistors) needed.
 
-`Website`: [LightSensor]
+`Website`:  [LightSensor]
 
-[WaterTemperature]:https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf
-
-[HIH6030]:https://www.farnell.com/datasheets/1927619.pdf
-
-[LightSensor]:http://www.uugear.com/product/uugear-light-sensor-module-4-wire-with-both-digital-and-analog-output/
-
-## Arduino level sensor
+## Atmega level sensor
 ### Specifications
 * Type: analog
 * Operating temperature: 10℃ - 30℃
@@ -111,3 +104,11 @@ Very easy module to measure the light intensity of the environement of the plant
 * Measuring liquid levels
 
 Sensor that will be used to detect/secure the water level of the plant reservoirs. It's an analog sensor and will be read by a microcontroller. That value will be send over I2C to the main controller.
+
+[WaterTemperature]:https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf
+
+[HIH6030]:https://www.farnell.com/datasheets/1927619.pdf
+
+[LightSensor]:http://www.uugear.com/product/uugear-light-sensor-module-4-wire-with-both-digital-and-analog-output/
+
+[link]: https://ag.umass.edu/greenhouse-floriculture/fact-sheets/water-quality-ph-alkalinity
