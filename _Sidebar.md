@@ -2,6 +2,7 @@
 
 ## General
 * [Home](https://github.com/jp19-lafa/Documentation/wiki)
+* [Jira](https://github.com/jp19-lafa/Documentation/wiki/Jira)
 
 ## Git
 * [Issues](https://github.com/jp19-lafa/Documentation/wiki/Issues)
