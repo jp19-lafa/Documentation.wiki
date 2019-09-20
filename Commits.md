@@ -50,5 +50,5 @@ Added new options to a partitiontable object
 <br>
 [GPG On Github](https://help.github.com/en/articles/generating-a-new-gpg-key)
 
-#### Only function
+#### One goal
 [](#function) Each commit should only add one thing (functional thing). Eg add `file creation` or add new `parsable object` etc. No commit should contain something like this `Added parser and writer` The `and` is a dead giveaway that you are doing multiple things.
