@@ -1,4 +1,4 @@
-# Actuators <img src="https://raw.githubusercontent.com/jp19-lafa/Documentation/master/images/branding/plant_transparent.png" alt="Logo" width="30" height="30">
+# Actuator analysis <img src="https://raw.githubusercontent.com/jp19-lafa/Documentation/master/images/branding/plant_transparent.png" alt="Logo" width="30" height="30">
 
 ## Ledstrip verlichting
 
