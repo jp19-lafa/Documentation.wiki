@@ -51,7 +51,7 @@ Peristaltic pumps are used to pump fluids without exposing those fluids to the p
 This stepper motor will be used in the XY-system to move the camera that will monitor the plants stages of growth.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jp19-lafa/Documentation/analysis/actuators/images/actuators/Torque_Curve.png">
+  <img src="https://raw.githubusercontent.com/jp19-lafa/Documentation/master/images/actuators/Torque_Curve.png">
 </p>
 
 `Website`: [Nema17]
