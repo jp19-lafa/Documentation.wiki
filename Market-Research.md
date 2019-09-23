@@ -1,4 +1,4 @@
-# Market research <img src="https://raw.githubusercontent.com/jp19-lafa/Documentation/master/images/branding/plant_transparent.png" alt="Logo" width="30" height="30">
+# Market Research <img src="https://raw.githubusercontent.com/jp19-lafa/Documentation/master/images/branding/plant_transparent.png" alt="Logo" width="30" height="30">
 
 ## SproutsIO
 
