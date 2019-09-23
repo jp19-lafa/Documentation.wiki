@@ -1,4 +1,4 @@
-# Web Platform Analyse
+# Web Platform Analysis
 
 ## Functionality
 
