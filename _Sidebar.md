@@ -21,3 +21,4 @@
 * [Argumentation](https://github.com/jp19-lafa/Documentation/wiki/Argumentation)
 * [Sensors](https://github.com/jp19-lafa/Documentation/wiki/Sensors)
 * [Actuators](https://github.com/jp19-lafa/Documentation/wiki/Actuators)
+* [Market Research](https://github.com/jp19-lafa/Documentation/wiki/marketResearch)
