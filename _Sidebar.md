@@ -19,6 +19,14 @@
 
 ## Analysis
 * [Argumentation](https://github.com/jp19-lafa/Documentation/wiki/Argumentation)
+* [Analysis](https://github.com/jp19-lafa/Documentation/wiki/Analysis)
+* [Controllers](https://github.com/jp19-lafa/Documentation/wiki/Controllers)
 * [Sensors](https://github.com/jp19-lafa/Documentation/wiki/Sensors)
 * [Actuators](https://github.com/jp19-lafa/Documentation/wiki/Actuators)
+* [Communication](https://github.com/jp19-lafa/Documentation/wiki/Communication)
+* [Data](https://github.com/jp19-lafa/Documentation/wiki/Data)
+* [Web Platform](https://github.com/jp19-lafa/Documentation/wiki/Web-Platform)
+* [Computer Vision](https://github.com/jp19-lafa/Documentation/wiki/Computer-Vision)
+* [Flowcharts](https://github.com/jp19-lafa/Documentation/wiki/Flowcharts)
+* [Structure](https://github.com/jp19-lafa/Documentation/wiki/Structure)
 * [Market Research](https://github.com/jp19-lafa/Documentation/wiki/Market-Research)
