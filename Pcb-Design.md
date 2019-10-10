@@ -23,6 +23,6 @@
 <img src='https://raw.githubusercontent.com/jp19-lafa/Documentation/master/images/pcb/Manufactered_Board.png'>
 </p>
 
-### Calculated price for 1 board: €56,89
+`Calculated price for 1 board: €56,89`
 
 
