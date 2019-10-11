@@ -7,7 +7,7 @@
 * 300 Ohm resistor (x3)
 * 1k Ohm resistor (x6)
 * Fuses (x5)
-* Polarity diodes (x3)
+* Diodes, reverse polarity protection (x3)
 * Header-pins to plug in the sensors/actuators (x34)
 
 ## Schematic
