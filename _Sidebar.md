@@ -3,6 +3,7 @@
 ## General
 * [Home](https://github.com/jp19-lafa/Documentation/wiki)
 * [Jira](https://github.com/jp19-lafa/Documentation/wiki/Jira)
+* [License claims](https://github.com/jp19-lafa/Documentation/wiki/License-claims)
 
 ## Git
 * [Issues](https://github.com/jp19-lafa/Documentation/wiki/Issues)
